@@ -53,9 +53,6 @@ V = W / Q = 12 / 3 = 4 V
 - Can I explain the difference between voltage and current without looking at the notes?
 
 ## References
-- [All About Circuits — Electric Charge](https://www.allaboutcircuits.com/textbook/direct-current/chpt-1/electric-charge/)
-- [All About Circuits — Voltage](https://www.allaboutcircuits.com/textbook/direct-current/chpt-1/voltage/)
-- [All About Circuits — Current](https://www.allaboutcircuits.com/textbook/direct-current/chpt-1/current/)
-- [All About Circuits — Resistance](https://www.allaboutcircuits.com/textbook/direct-current/chpt-1/resistance/)
+- [All About Circuits](https://www.allaboutcircuits.com/)
 
 **Safety:** Keep practical work to simulations. Do not work on mains-voltage circuits.
