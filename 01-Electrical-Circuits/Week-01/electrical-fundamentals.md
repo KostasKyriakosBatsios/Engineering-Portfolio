@@ -6,7 +6,7 @@
 ## 1. Electric charge (Q)
 - Symbol: Q
 - Unit: coulomb (C)
-- A fundamental property of matter related to electrical interaction. Protons carry positive charge; electrons carry negative charge; Neutrons carry zero charge.
+- A fundamental property of matter related to electrical interaction. Protons carry positive charge; electrons carry negative charge; neutrons carry zero charge.
 - Elementary charge magnitude: e = 1.602 × 10⁻¹⁹ C
 
 ## 2. Voltage (V)
