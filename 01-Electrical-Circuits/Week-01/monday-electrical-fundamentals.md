@@ -1,6 +1,8 @@
-# Week 01 — Electrical Fundamentals
+# Monday — Electrical Fundamentals
 
-**Status:** In progress  
+**Week:** 01  
+**Date:** 2026-11-30  
+**Status:** Completed    
 **Goal:** Explain the basic electrical quantities, their units, and how they relate.
 
 ## 1. Electric charge (Q)
