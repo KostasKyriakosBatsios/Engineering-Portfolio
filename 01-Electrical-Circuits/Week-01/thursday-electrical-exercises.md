@@ -3,8 +3,8 @@
 **Week:** 01  
 **Date:** 2026-12-03  
 **Status:** Completed  
-**Result:** 5/5 correct
-**Goal:** Apply the definitions and relationships of electric current, voltage, charge, and resistance to basic numerical problems.
+**Result:** 5/5 correct  
+**Goal:** Apply the definitions and relationships of electric current, voltage, charge, and resistance to basic numerical problems.  
 
 ## 1. Exercises and solutions
 
