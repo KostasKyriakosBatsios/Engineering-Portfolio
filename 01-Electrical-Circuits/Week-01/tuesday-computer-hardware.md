@@ -1,6 +1,8 @@
-# Computer Hardware Fundamentals
+# Tuesday - Computer Hardware Fundamentals
 
-**Status:** In progress  
+**Week:** 01  
+**Date:** 2026-12-01  
+**Status:** Completed    
 **Goal:** Identify the main components of a computer, explain their roles, and understand how they exchange data and receive electrical power.
 
 ## 1. Overview
