@@ -196,6 +196,7 @@ The simulator is a learning aid. Compare its results with the hand calculations.
 ## References
 
 - [Falstad Circuit Simulator](https://falstad.com/circuit/)
-- [All About Circuits — Direct Current (DC)](https://www.allaboutcircuits.com/textbook/direct-current/)
+- [All About Circuits — Simple Series Circuits](https://www.allaboutcircuits.com/textbook/direct-current/chpt-5/simple-series-circuits/))
+- [All About Circuits - Simple Parallel Circuits](https://www.allaboutcircuits.com/textbook/direct-current/chpt-5/simple-parallel-circuits/)
 
 **Safety:** Use simulation for these exercises. Do not work on mains-voltage circuits.
