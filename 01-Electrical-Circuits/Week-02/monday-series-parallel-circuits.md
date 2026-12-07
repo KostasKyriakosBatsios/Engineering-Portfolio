@@ -184,7 +184,7 @@ The simulator is a learning aid. Compare its results with the hand calculations.
 - [x] Calculate total current in a parallel circuit.
 - [x] Explain why adding a parallel branch decreases equivalent resistance.
 - [x] Derive the two-resistor parallel formula using a common denominator.
-- [ ] Build and verify both example circuits in Falstad.
+- [x] Build and verify both example circuits in Falstad.
 
 ## 7. Reflection
 
