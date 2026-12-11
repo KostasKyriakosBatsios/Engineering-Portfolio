@@ -2,6 +2,16 @@
 
 Foundations of electrical engineering: charge, voltage, current, resistance, power, DC networks, circuit laws, and basic components.
 
+## Completed study notes
+
+### Week 01 — Electrical fundamentals
+- [Monday — Electrical Fundamentals](Week-01/monday-electrical-fundamentals.md)
+- [Thursday — Electrical Quantities Exercises](Week-01/thursday-electrical-exercises.md)
+
+### Week 02 — DC circuit analysis
+- [Monday — Series and Parallel Circuits](Week-02/monday-series-parallel-circuits.md)
+- [Thursday — Series, Parallel, and Mixed Circuit Analysis](Week-02/thursday-circuit-analysis.md)
+
 ## Planned progression
 - Electrical quantities and units
 - Ohm's law and power
@@ -10,4 +20,4 @@ Foundations of electrical engineering: charge, voltage, current, resistance, pow
 - Resistors, capacitors, inductors, diodes, and transistors
 - Circuit simulation with LTspice
 
-Start here: [Week 01](Week-01/electrical-fundamentals.md)
+**Current focus:** DC resistor networks, equivalent resistance, voltage/current division, and verification using KCL and KVL.
