@@ -11,6 +11,7 @@ Practical focus: identify components, understand compatibility, and diagnose com
 - [Friday — PC Hardware Inspection Methodology](Week-01/friday-pc-hardware-inspection.md)
 
 ### Week 02 — CPU, memory, and storage
+- [Week 02 index](Week-02/README.md)
 - [Tuesday — CPU, Memory, and Storage](Week-02/tuesday-cpu-memory-storage.md)
 
 ## Current learning outcomes
@@ -20,4 +21,8 @@ Practical focus: identify components, understand compatibility, and diagnose com
 - Understand DDR transfer rates and single-/dual-channel memory.
 - Use a repeatable, read-only approach to inspect PC hardware and document findings without publishing machine-specific inventory data.
 
-**Next topics:** motherboard buses, firmware/UEFI, GPU architecture, power delivery, and hardware troubleshooting.
+## Planned progression
+- Motherboard buses and interfaces
+- UEFI/BIOS and boot process
+- GPU architecture and graphics processing
+- Power delivery, thermal behavior, and hardware troubleshooting
