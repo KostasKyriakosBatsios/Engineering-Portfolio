@@ -54,7 +54,7 @@ A 12-month, hands-on learning journey to refresh and strengthen my engineering f
 - [x] Monday: Series and Parallel Circuits — [study notes](01-Electrical-Circuits/Week-02/monday-series-parallel-circuits.md)
 - [x] Tuesday: CPU, Memory, and Storage — [study notes](03-Computer-Architecture/Week-02/tuesday-cpu-memory-storage.md)
 - [x] Thursday: Series, Parallel, and Mixed Circuit Analysis — [exercise notes](01-Electrical-Circuits/Week-02/thursday-circuit-analysis.md)
-- [ ] Friday: Windows Performance Investigation
+- [x] Friday: Windows Performance Investigation — [practical notes](07-Windows-Administration/Week-02/friday-windows-performance-investigation.md)
 - [ ] Weekly review and documentation
 
 ## Documentation standard
