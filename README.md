@@ -19,16 +19,16 @@ A 12-month, hands-on learning journey to refresh and strengthen my engineering f
 
 | Area | Focus | Section guide |
 |---|---|---|
-| `01-Electrical-Circuits` | Electrical quantities and DC circuit analysis | [Open](01-Electrical-Circuits/README.md) |
-| `02-Analog-Digital-Electronics` | Analog and digital electronics | [Open](02-Analog-Digital-Electronics/README.md) |
+| `01-Electrical-Circuits` | Electrical quantities, DC circuits, components | [Open](01-Electrical-Circuits/README.md) |
+| `02-Analog-Digital-Electronics` | Analog and digital fundamentals | [Open](02-Analog-Digital-Electronics/README.md) |
 | `03-Computer-Architecture` | PC hardware and computer organization | [Open](03-Computer-Architecture/README.md) |
-| `04-Embedded-Systems` | Microcontrollers, interfaces, and sensors | [Open](04-Embedded-Systems/README.md) |
-| `05-PCB-Design` | Schematics and PCB layout | [Open](05-PCB-Design/README.md) |
-| `06-Computer-Networks` | TCP/IP, subnetting, switching, and routing | [Open](06-Computer-Networks/README.md) |
-| `07-Windows-Administration` | Windows administration and support | [Open](07-Windows-Administration/README.md) |
+| `04-Embedded-Systems` | Microcontrollers, interfaces, sensors | [Open](04-Embedded-Systems/README.md) |
+| `05-PCB-Design` | Schematics and PCB design | [Open](05-PCB-Design/README.md) |
+| `06-Computer-Networks` | TCP/IP, subnetting, switching, routing | [Open](06-Computer-Networks/README.md) |
+| `07-Windows-Administration` | Windows administration and troubleshooting | [Open](07-Windows-Administration/README.md) |
 | `08-Linux` | Linux fundamentals and administration | [Open](08-Linux/README.md) |
 | `09-PowerShell-Python` | Scripting and IT automation | [Open](09-PowerShell-Python/README.md) |
-| `10-Troubleshooting` | Structured diagnostic cases and methodology | [Open](10-Troubleshooting/README.md) |
+| `10-Troubleshooting` | Structured diagnosis and technical reports | [Open](10-Troubleshooting/README.md) |
 | `Final-Project` | Progressive engineering projects | [Open](Final-Project/README.md) |
 
 ## Weekly study rhythm
@@ -56,8 +56,8 @@ A 12-month, hands-on learning journey to refresh and strengthen my engineering f
 - [x] Friday: Windows Performance Investigation — [practical notes](07-Windows-Administration/Week-02/friday-windows-performance-investigation.md)
 - [ ] Sunday: Weekly review and documentation
 
-## Progressive project roadmap
-- [Project C — IT Diagnostic Toolkit](Final-Project/Project-C-IT-Diagnostic-Toolkit/README.md): Stage 1 completed; additional diagnostic capabilities remain planned.
+## Project roadmap
+- [Project C — IT Diagnostic Toolkit](Final-Project/Project-C-IT-Diagnostic-Toolkit/README.md): Stage 1 completed; future diagnostic capabilities planned.
 - Project A — Electronics Engineering: planned for Weeks 14–26.
 - Project B — Embedded Systems: planned for Weeks 27–39.
 - Project D — Control Systems: planned for Weeks 40–52.
