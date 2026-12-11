@@ -17,19 +17,19 @@ A 12-month, hands-on learning journey to refresh and strengthen my engineering f
 
 ## Repository map
 
-| Area | Focus |
-|---|---|
-| `01-Electrical-Circuits` | Electrical quantities, DC circuits, components |
-| `02-Analog-Digital-Electronics` | Analog and digital fundamentals |
-| `03-Computer-Architecture` | PC hardware and computer organization |
-| `04-Embedded-Systems` | Microcontrollers, interfaces, sensors |
-| `05-PCB-Design` | Schematics and PCB design |
-| `06-Computer-Networks` | TCP/IP, subnetting, switching, routing |
-| `07-Windows-Administration` | Windows administration and troubleshooting |
-| `08-Linux` | Linux fundamentals and administration |
-| `09-PowerShell-Python` | Scripting and IT automation |
-| `10-Troubleshooting` | Structured diagnosis and technical reports |
-| `Final-Project` | Integrated capstone project |
+| Area | Focus | Section guide |
+|---|---|---|
+| `01-Electrical-Circuits` | Electrical quantities and DC circuit analysis | [Open](01-Electrical-Circuits/README.md) |
+| `02-Analog-Digital-Electronics` | Analog and digital electronics | [Open](02-Analog-Digital-Electronics/README.md) |
+| `03-Computer-Architecture` | PC hardware and computer organization | [Open](03-Computer-Architecture/README.md) |
+| `04-Embedded-Systems` | Microcontrollers, interfaces, and sensors | [Open](04-Embedded-Systems/README.md) |
+| `05-PCB-Design` | Schematics and PCB layout | [Open](05-PCB-Design/README.md) |
+| `06-Computer-Networks` | TCP/IP, subnetting, switching, and routing | [Open](06-Computer-Networks/README.md) |
+| `07-Windows-Administration` | Windows administration and support | [Open](07-Windows-Administration/README.md) |
+| `08-Linux` | Linux fundamentals and administration | [Open](08-Linux/README.md) |
+| `09-PowerShell-Python` | Scripting and IT automation | [Open](09-PowerShell-Python/README.md) |
+| `10-Troubleshooting` | Structured diagnostic cases and methodology | [Open](10-Troubleshooting/README.md) |
+| `Final-Project` | Progressive engineering projects | [Open](Final-Project/README.md) |
 
 ## Weekly study rhythm
 - Monday: Electronics theory
@@ -43,19 +43,24 @@ A 12-month, hands-on learning journey to refresh and strengthen my engineering f
 ## Progress
 
 ### Week 01 — Foundations
-- [x] Electrical fundamentals and Ohm's Law
-- [x] PC architecture fundamentals
-- [x] Electrical exercises
-- [x] Practical PC hardware inspection
-- [x] Project C — Stage 1: Hardware Inventory Report Generator
-- [x] Weekly review and portfolio documentation
+- [x] Monday: Electrical Fundamentals — [notes](01-Electrical-Circuits/Week-01/monday-electrical-fundamentals.md)
+- [x] Tuesday: Computer Hardware Fundamentals — [notes](03-Computer-Architecture/Week-01/tuesday-computer-hardware.md)
+- [x] Thursday: Electrical Quantities Exercises — [notes](01-Electrical-Circuits/Week-01/thursday-electrical-exercises.md)
+- [x] Friday: PC Hardware Inspection — [methodology](03-Computer-Architecture/Week-01/friday-pc-hardware-inspection.md)
+- [x] Project C, Stage 1: Hardware Inventory Report Generator — [project](Final-Project/Project-C-IT-Diagnostic-Toolkit/README.md)
 
-### Week 02 — Circuit Analysis and Computer Architecture
-- [x] Monday: Series and Parallel Circuits — [study notes](01-Electrical-Circuits/Week-02/monday-series-parallel-circuits.md)
-- [x] Tuesday: CPU, Memory, and Storage — [study notes](03-Computer-Architecture/Week-02/tuesday-cpu-memory-storage.md)
+### Week 02 — Circuit Analysis and Computer Systems
+- [x] Monday: Series and Parallel Circuits — [notes](01-Electrical-Circuits/Week-02/monday-series-parallel-circuits.md)
+- [x] Tuesday: CPU, Memory, and Storage — [notes](03-Computer-Architecture/Week-02/tuesday-cpu-memory-storage.md)
 - [x] Thursday: Series, Parallel, and Mixed Circuit Analysis — [exercise notes](01-Electrical-Circuits/Week-02/thursday-circuit-analysis.md)
 - [x] Friday: Windows Performance Investigation — [practical notes](07-Windows-Administration/Week-02/friday-windows-performance-investigation.md)
-- [ ] Weekly review and documentation
+- [ ] Sunday: Weekly review and documentation
+
+## Progressive project roadmap
+- [Project C — IT Diagnostic Toolkit](Final-Project/Project-C-IT-Diagnostic-Toolkit/README.md): Stage 1 completed; additional diagnostic capabilities remain planned.
+- Project A — Electronics Engineering: planned for Weeks 14–26.
+- Project B — Embedded Systems: planned for Weeks 27–39.
+- Project D — Control Systems: planned for Weeks 40–52.
 
 ## Documentation standard
 For each topic, record:
@@ -66,4 +71,6 @@ For each topic, record:
 5. Problems encountered and how they were diagnosed
 6. Questions to revisit
 
-> Safety: Do not experiment with mains-voltage circuits. Use circuit simulation for electrical labs unless working under appropriate supervision and with suitable equipment.
+## Privacy and safety
+- Do not publish machine-specific inventory reports, hostnames, serial numbers, asset tags, or private system details.
+- Do not experiment with mains-voltage circuits. Use circuit simulation unless working under appropriate supervision and with suitable equipment.
