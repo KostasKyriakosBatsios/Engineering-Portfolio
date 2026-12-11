@@ -11,25 +11,17 @@ Used **Task Manager → Performance** to inspect CPU, Memory, and Disk. Repeated
 
 Used **Task Manager → Processes**, sorted by CPU, to identify processes contributing to CPU activity.
 
-The measurements below are observations from this test session, not a standardized benchmark.
+The observations below summarize the exercise without publishing a detailed hardware inventory or a machine-specific performance snapshot.
 
 ## 2. CPU observations
 
-### Idle observation
+### Idle and workload observations
 
-- CPU utilization at the initial idle check: approximately 2–4%.
-- The processor was reported with 6 cores and 6 logical processors.
-- The displayed current speed was approximately 2.81 GHz.
-
-### Workload observations
-
-- Opening several browser tabs together with VS Code caused a brief CPU peak of up to 100%; utilization then dropped markedly.
-- During a browser refresh, Brave appeared at the top of the Processes CPU list, with an observed value around 31.8%.
-- VS Code showed a short peak of approximately 40% during the combined workload.
-- During a separate VS Code-only observation, the **VS Code process** showed:
-  - Idle: approximately 0–6.2%.
-  - Typing or modifying a file: approximately 13.5–30%.
-- During a VS Code update, total CPU utilization was also observed reaching 100% temporarily.
+- CPU utilization was low during the initial idle observation.
+- Opening several browser tabs together with VS Code caused a brief peak in total CPU utilization; it dropped markedly afterward.
+- During a browser refresh, Brave appeared near the top of the Processes CPU list.
+- VS Code showed increased process-level CPU activity during file editing and a temporary increase during an update.
+- When VS Code was left idle, its process-level CPU activity was lower than during typing or modifying a file.
 
 ### Interpretation
 
@@ -41,52 +33,38 @@ Potential contributors to VS Code activity include editor services, language ana
 
 ## 3. Memory observations
 
-The initial observation and the later workload observation were:
+Memory use increased when the browser tabs and VS Code were active, while a substantial amount of memory remained available in the observed workload.
 
-| Measurement | Initial observation | During workload |
-|---|---:|---:|
-| In use | 5.3 GB | 6.7 GB |
-| Available | 10.6 GB | 9.2 GB |
-| Committed | 6.8 / 16.9 GB | 8.5 / 16.9 GB |
-| Cached | 8.3 GB | 8.6 GB |
-| Hardware compressed | 47.6 MB | 32.4 MB |
+Important distinctions:
+- **In use** describes memory currently being used by applications and the operating system.
+- **Available** includes memory that can be supplied to applications without requiring immediate paging.
+- **Committed** is a virtual-memory commitment measurement and is not the same as installed physical RAM.
+- **Cached** memory is used to keep recently accessed data readily available; it should not simply be added to the In use figure as though it were separate physical memory.
 
 ### Interpretation
 
-- Memory in use increased by approximately 1.4 GB during the workload.
-- Available memory decreased, but approximately 9.2 GB remained available in the later observation.
-- The committed value is a commitment limit measurement, not a direct measure of installed physical RAM.
-- Cached memory is used to keep recently accessed data readily available; it should not simply be added to the In use figure as though it were separate physical memory.
-
-No obvious memory pressure was indicated by these observations. This is a snapshot-based interpretation, not a long-duration memory-leak test.
+No obvious memory pressure was indicated by the observations. This is a snapshot-based interpretation, not a long-duration memory-leak test.
 
 ## 4. Storage observations
 
-The Task Manager entry appeared as **Disk 0 (C: E:)**, and the device type was reported as NVMe SSD.
+Task Manager showed low disk activity during the captured idle and light-workload observations.
 
-Observed activity was low:
+### Understanding a Disk entry with multiple drive letters
 
-- Active time at the initial check: approximately 0–2%.
-- Average response time at the initial check: approximately 0–3 ms.
-- Read activity was 0 KB/s during the idle observation.
-- Write activity remained very low, with observed peaks of approximately 175–260 KB/s.
-
-### Understanding the Disk 0 (C: E:) label
-
-Task Manager can show more than one drive letter beside a single physical disk entry. This indicates that the listed volumes are associated with that physical disk; it does not mean that C: and E: are necessarily separate physical drives.
+Task Manager can show more than one drive letter beside a single physical disk entry. This indicates that the listed volumes are associated with that physical disk; it does not mean that the drive letters necessarily represent separate physical drives.
 
 To inspect the exact volume and partition layout, use **Disk Management**. Do not change, format, delete, or resize partitions as part of this observation exercise.
 
 ### Interpretation
 
-The disk showed very little activity during the captured observations. These readings do not establish maximum SSD performance or overall drive health; a workload benchmark and a separate health check would be needed for those conclusions.
+The disk showed very little activity during the observations. These readings do not establish maximum SSD performance or overall drive health; a workload benchmark and a separate health check would be needed for those conclusions.
 
 ## 5. Overall findings
 
 - CPU activity increased during application startup, browser refreshes, editing, and updating, but the observed peaks dropped quickly.
 - Brave and VS Code appeared among the leading CPU-consuming processes during their respective tasks.
-- VS Code's process-level CPU usage was higher during file editing than while idle.
-- Memory usage increased during the workload, while a substantial amount remained available.
+- VS Code's process-level CPU activity was higher during file editing than while idle.
+- Memory use increased during the workload while available memory remained sufficient for the observed tasks.
 - Disk activity remained low during the observations.
 
 **Conclusion:** No sustained CPU, memory, or disk bottleneck was identified in this short test. This is not a full performance benchmark or a hardware health assessment.
@@ -119,4 +97,8 @@ The disk showed very little activity during the captured observations. These rea
 - What additional checks would be required before concluding that an SSD is healthy?
 - How would a longer observation help distinguish a temporary workload peak from a persistent issue?
 
-**Note:** All measurements are snapshots from a learning exercise. They should not be generalized to other computers or treated as a formal benchmark.
+## Privacy note
+
+This public portfolio records the diagnostic method and general findings, not the computer's exact hardware inventory, device identifiers, or detailed machine-specific performance snapshot.
+
+**Note:** The observations are from a learning exercise and should not be generalized to other computers or treated as a formal benchmark.
