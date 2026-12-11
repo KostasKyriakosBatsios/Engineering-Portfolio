@@ -9,6 +9,7 @@ Foundations of electrical engineering: charge, voltage, current, resistance, pow
 - [Thursday — Electrical Quantities Exercises](Week-01/thursday-electrical-exercises.md)
 
 ### Week 02 — DC circuit analysis
+- [Week 02 index](Week-02/README.md)
 - [Monday — Series and Parallel Circuits](Week-02/monday-series-parallel-circuits.md)
 - [Thursday — Series, Parallel, and Mixed Circuit Analysis](Week-02/thursday-circuit-analysis.md)
 
