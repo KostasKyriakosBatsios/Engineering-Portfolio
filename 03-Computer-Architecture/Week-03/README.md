@@ -1,0 +1,23 @@
+# Week 03 — Computer Architecture
+
+**Focus:** Understand the motherboard as a PCB, component interconnection, introductory bus functions, PCIe lanes, storage interfaces, and expansion slots.
+
+## Study sessions
+
+- [Tuesday — Motherboard, Buses, PCIe, Storage Interfaces, and Expansion Slots](tuesday-motherboard-buses-pcie-storage.md)
+
+## Learning outcomes
+
+- Explain the motherboard's role in mechanical mounting, electrical interconnection, signal routing, and power distribution.
+- Distinguish power-delivery paths from signal paths.
+- Explain the simplified functions of address, data, and control bus categories.
+- Describe PCIe lane width and generation as separate factors affecting bandwidth.
+- Distinguish a PCIe slot's physical size from its electrical lane configuration.
+- Explain the difference between SATA, NVMe, and the M.2 form factor.
+- Check motherboard documentation for PCIe and M.2 compatibility.
+
+## Progress
+
+- [x] Tuesday: Motherboard, buses, PCIe, SATA, NVMe, and expansion devices
+
+**Next topics:** Continue with motherboard firmware/UEFI, boot process, GPU architecture, and power delivery.
