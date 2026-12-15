@@ -58,7 +58,7 @@ A 12-month, hands-on learning journey to refresh and strengthen my engineering f
 
 ### Week 03 — Kirchhoff's Laws and Computer Systems
 - [x] Monday: Kirchhoff's Laws (KCL and KVL) — [study notes](01-Electrical-Circuits/Week-03/monday-kirchhoff-laws.md)
-- [ ] Tuesday: Motherboard, buses, PCIe, SATA, NVMe, and expansion devices
+- [x] Tuesday: Motherboard, buses, PCIe, SATA, NVMe, and expansion devices — [study notes](03-Computer-Architecture/Week-03/tuesday-motherboard-buses-pcie-storage.md)
 - [ ] Thursday: Circuit exercises and applications
 - [ ] Friday: IT practical study
 - [ ] Sunday: Weekly review and documentation
