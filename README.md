@@ -56,6 +56,13 @@ A 12-month, hands-on learning journey to refresh and strengthen my engineering f
 - [x] Friday: Windows Performance Investigation — [practical notes](07-Windows-Administration/Week-02/friday-windows-performance-investigation.md)
 - [ ] Sunday: Weekly review and documentation
 
+### Week 03 — Kirchhoff's Laws and Computer Systems
+- [x] Monday: Kirchhoff's Laws (KCL and KVL) — [study notes](01-Electrical-Circuits/Week-03/monday-kirchhoff-laws.md)
+- [ ] Tuesday: Motherboard, buses, PCIe, SATA, NVMe, and expansion devices
+- [ ] Thursday: Circuit exercises and applications
+- [ ] Friday: IT practical study
+- [ ] Sunday: Weekly review and documentation
+
 ## Project roadmap
 - [Project C — IT Diagnostic Toolkit](Final-Project/Project-C-IT-Diagnostic-Toolkit/README.md): Stage 1 completed; future diagnostic capabilities planned.
 - Project A — Electronics Engineering: planned for Weeks 14–26.
