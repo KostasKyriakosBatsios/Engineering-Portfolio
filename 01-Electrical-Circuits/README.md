@@ -16,6 +16,7 @@ Foundations of electrical engineering: charge, voltage, current, resistance, pow
 ### Week 03 — Kirchhoff's Laws
 - [Week 03 index](Week-03/README.md)
 - [Monday — Kirchhoff's Laws: KCL and KVL](Week-03/monday-kirchhoff-laws.md)
+- [Thursday — Kirchhoff's Laws: Circuit Applications](Week-03/thursday-kirchhoff-laws-applications.md)
 
 ## Planned progression
 - Electrical quantities and units
