@@ -4,6 +4,7 @@
 
 ## Study sessions
 - [Monday — Kirchhoff's Laws: KCL and KVL](monday-kirchhoff-laws.md)
+- [Thursday — Kirchhoff's Laws: Circuit Applications](thursday-kirchhoff-laws-applications.md)
 
 ## Learning outcomes
 - Apply KCL to determine unknown currents at a node.
@@ -14,4 +15,4 @@
 
 ## Progress
 - [x] Monday — KCL and KVL theory, worked examples, and conceptual exercises
-- [ ] Thursday — Circuit exercises and applications
+- [x] Thursday — Circuit exercises and applications
