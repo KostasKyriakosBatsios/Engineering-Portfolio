@@ -17,6 +17,7 @@ Practical focus: identify components, understand compatibility, and diagnose com
 ### Week 03 — Motherboard and component interconnects
 - [Week 03 index](Week-03/README.md)
 - [Tuesday — Motherboard, Buses, PCIe, Storage Interfaces, and Expansion Slots](Week-03/tuesday-motherboard-buses-pcie-storage.md)
+- [Friday — Device Manager and PCIe/NVMe Hardware Investigation](Week-03/friday-device-manager-pcie-nvme-investigation.md)
 
 ## Current learning outcomes
 - Distinguish physical CPU cores, software threads, and logical processors.
@@ -27,6 +28,7 @@ Practical focus: identify components, understand compatibility, and diagnose com
 - Distinguish the conceptual roles of address, data, and control bus functions.
 - Understand PCIe lane width, generation, and physical-versus-electrical slot configuration.
 - Distinguish the M.2 form factor from SATA and NVMe interfaces/protocols.
+- Inspect Windows PnP device relationships using Device Manager and PowerShell.
 - Use a repeatable, read-only approach to inspect PC hardware and document findings without publishing machine-specific inventory data.
 
 ## Planned progression
