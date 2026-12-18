@@ -60,7 +60,7 @@ A 12-month, hands-on learning journey to refresh and strengthen my engineering f
 - [x] Monday: Kirchhoff's Laws (KCL and KVL) — [study notes](01-Electrical-Circuits/Week-03/monday-kirchhoff-laws.md)
 - [x] Tuesday: Motherboard, buses, PCIe, SATA, NVMe, and expansion devices — [study notes](03-Computer-Architecture/Week-03/tuesday-motherboard-buses-pcie-storage.md)
 - [x] Thursday: Kirchhoff's Laws — circuit applications and two-source node analysis — [exercise notes](01-Electrical-Circuits/Week-03/thursday-kirchhoff-laws-applications.md)
-- [ ] Friday: IT practical study
+- [x] Friday: Device Manager and PCIe/NVMe Hardware Investigation — [practical notes](03-Computer-Architecture/Week-03/friday-device-manager-pcie-nvme-investigation.md)
 - [ ] Sunday: Weekly review and documentation
 
 ## Project roadmap
